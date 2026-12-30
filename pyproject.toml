@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vendorboundary"
+version = "0.1.0"
+description = "Offline third-party inventory, ownership and attestation review."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Akshay Kumar Sharma"}]
+dependencies = []
+keywords = ['vendor-risk', 'third-party-risk', 'attestation']
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+
+[project.urls]
+Repository = "https://github.com/akzarma/vendorboundary"
+Issues = "https://github.com/akzarma/vendorboundary/issues"
+
+[project.scripts]
+vendorboundary = "vendorboundary.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+vendorboundary = ["py.typed"]

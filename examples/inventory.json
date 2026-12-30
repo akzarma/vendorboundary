@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "vendors": [
+    {"id":"vendor-01","tier":"critical","owner":"ops-team","data_categories":["customer-contact"],"contract_end":"2026-12-31","last_reviewed":"2026-02-01"}
+  ],
+  "attestations": [
+    {"id":"evidence-01","vendor_id":"vendor-01","kind":"service-review","issued_on":"2026-02-01","valid_through":"2026-06-30","reference":"review/001"},
+    {"id":"evidence-02","vendor_id":"vendor-01","kind":"privacy-review","issued_on":"2026-02-01","valid_through":"2026-06-30","reference":"review/002"}
+  ]
+}

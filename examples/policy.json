@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "id": "vendor-review-v1",
+  "review_days": {"critical": 90, "standard": 365},
+  "baseline_evidence": ["service-review"],
+  "category_evidence": {"customer-contact": ["privacy-review"], "public": []}
+}
