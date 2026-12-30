@@ -1,5 +1,7 @@
 # VendorBoundary
 
+[![Tests](https://github.com/akzarma/vendorboundary/actions/workflows/test.yml/badge.svg)](https://github.com/akzarma/vendorboundary/actions/workflows/test.yml) [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Review a third-party inventory against a policy you control. VendorBoundary answers a narrow question: **which suppliers are missing an owner, a current review, a contract end date, a defined data scope or a required piece of evidence?** It reads two local JSON files and returns a deterministic report. It never contacts suppliers or opens evidence links.
 
 For example, a supplier may have a current service review but an expired privacy review. It should not be marked current just because one document is in date. Requirements here are per supplier: the baseline plus the obligations attached to that supplier’s data categories.
@@ -78,3 +80,15 @@ All dates are calendar dates in `YYYY-MM-DD` format. Unknown fields, duplicate I
 For the governance concepts behind supplier inventories, ownership and criticality, see the **GV.SC** category of the [NIST Cybersecurity Framework 2.0](https://doi.org/10.6028/NIST.CSWP.29). The example thresholds are illustrative, not NIST requirements.
 
 [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT license](LICENSE).
+
+## Related projects
+
+Complementary, independent tools for financial engineering and security-control reviews:
+
+- [LedgerProof](https://github.com/akzarma/ledgerproof) — settlement reconciliation and double-entry ledger checks.
+- [PolicyProof](https://github.com/akzarma/policyproof) — review of change approval and separation-of-duties evidence.
+- [PrivacyScope](https://github.com/akzarma/privacyscope) — schema-based data minimisation and retention.
+- [RecoveryProof](https://github.com/akzarma/recoveryproof) — synthetic restore exercise evidence and recovery objectives.
+- [IncidentEvidence](https://github.com/akzarma/incidentevidence) — incident claim, source and review tracking.
+
+Each tool is independently installable. These are early open-source releases with synthetic examples, not audited production security products.
